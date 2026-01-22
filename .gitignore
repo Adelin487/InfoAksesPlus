@@ -37,7 +37,6 @@ recordings/
 # ===============================
 # ML / Whisper / HuggingFace Cache
 # ===============================
-models/
 .cache/
 huggingface/
 hf_cache/
